@@ -1,0 +1,13 @@
+[Unit]
+Description=Checks the service status
+After=network.target
+
+[Service]
+User=devops
+Group=webteam
+ExecStart=/srv/team-project/heartbeat.sh
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
